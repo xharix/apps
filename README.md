@@ -9,3 +9,5 @@ Jeder Ordner ist gleich aufgebaut:
 - `icon.png`: App-Icon (sobald die Seite fertig ist)
 
 Gemeinsam für alle: `style.css` und `impressum.html`.
+
+Support-Adresse für alle Apps und Seiten: `brueger-apps@proton.me`. Keine eigenen Adressen pro App.
